@@ -1,0 +1,143 @@
+.voluntario {
+  padding: 4rem 2rem;
+  text-align: center;
+  background: #f7f7f7;
+
+  h2 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+  }
+
+  .voluntario_text {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 3rem;
+  }
+
+  /* ==== CARDS ==== */
+  .voluntario_cards {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+  }
+
+  .voluntario_card {
+    background: #ffffff;
+    border: 1px solid #dcdcdc;
+    border-radius: 12px;
+    padding: 1.7rem 1.2rem;
+    max-width: 280px;
+    width: 100%;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    text-align: center;
+
+    h3 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 0.6rem;
+    }
+
+    p {
+      font-size: 0.95rem;
+      color: #555;
+      line-height: 1.4rem;
+    }
+  }
+}
+
+
+.formSection {
+  background: #006e5f;
+  padding: 4rem 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+.formBox {
+  background: #ffffff;
+  padding: 2.5rem;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 900px;
+  box-shadow: 0px 3px 12px rgba(0, 0, 0, 0.1);
+
+  h2 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+  }
+}
+
+
+.groupTitle {
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+  margin-top: 1rem;
+}
+
+
+.row {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+
+  input {
+    flex: 1;
+  }
+}
+
+
+input,
+textarea {
+  width: 100%;
+  padding: 0.9rem;
+  border: 1px solid #c9c9c9;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+
+  &:focus {
+    border-color: #009f7a;
+  }
+}
+
+
+.info {
+  text-align: center;
+  color: #666;
+  margin: 1rem 0 1.5rem;
+  font-size: 0.9rem;
+}
+
+
+.submitBtn {
+  display: block;
+  margin: 0 auto;
+  padding: 0.9rem 2.5rem;
+  background: #009f7a;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.2s;
+
+  &:hover {
+    background: #007d61;
+  }
+}
+
+
+
+@media (max-width: 700px) {
+  .row {
+    flex-direction: column;
+  }
+
+  .voluntario_cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}
